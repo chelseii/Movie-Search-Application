@@ -1,4 +1,4 @@
-# 🎬 Movie App
+## 🎬 Movie App
 
 A client-side web application built with **React** and **Vite** that allows users to:
 
@@ -16,7 +16,7 @@ A client-side web application built with **React** and **Vite** that allows user
 - **JWT Authentication**
 
 
-# ⚠️ Security Note
+## ˙⋆✮ Security Note
 
 This project is a portfolio/demo app.
 - For simplicity, it stores JWT tokens (bearer/refresh) in localStorage.
