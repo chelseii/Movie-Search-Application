@@ -1,0 +1,57 @@
+.movie-details-page {
+    padding: 6rem;
+    max-width: 900px;
+    margin: 0 auto;
+    font-family: sans-serif;
+}
+
+.back-btn {
+    margin-bottom: 1.5rem;
+    margin-top: 1.5rem;
+    padding: 5px 10px;
+    cursor: pointer;
+    font-size: 14px;
+
+    background-color: #F5EEDD;
+    border-width: 3px;
+    border-color: #8a7259;
+    border-style: solid;
+    border-radius: 10px;
+}
+
+.back-btn:hover {
+    background-color: #ccb399;
+}
+
+.movie-details-layout {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.movie-info {
+    flex: 1;
+}
+
+.movie-info p {
+    margin: 8px 0;
+}
+
+.movie-principals {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+.movie-principals th,
+.movie-principals td {
+    padding: 10px;
+    border: 1px solid #ccb399;
+    border-width: 2px;
+    text-align: left;
+    font-size: 14px;
+}
+
+.movie-principals th {
+    background-color: #ccb399;
+}

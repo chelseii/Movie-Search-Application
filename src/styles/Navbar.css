@@ -1,0 +1,64 @@
+/* MAIN ICON - placed slightly to the left of the centered nav */
+header {
+  background-color: #a08363;
+  border-radius: 25px;
+  position: fixed;
+  top: 25px;
+  left: 150px;
+  right: 150px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+  background-color: #a08363;
+  z-index: 10;
+  max-width: 100%;
+}
+
+.main-icon-container {
+  position: fixed;
+  top: 25px;
+  left: 50px;
+}
+
+.main-icon-container img {
+  width: 57px;
+  height: auto;
+}
+
+/* NAV BAR */
+nav ul {
+  list-style-type: none;
+  display: flex;
+  justify-content: space-around;
+  margin: 0;
+  padding: 0;
+  gap: 1rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  border-radius: 10px;
+}
+
+nav a:hover {
+  background-color: #8a7259;
+}
+
+.logout-btn {
+  background: none;
+  border: none;
+  border-radius: 10px;
+  font-weight: bo;
+  color: #d3b89a;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.logout-btn:hover {
+  text-decoration: underline;
+}
+
+.user-email{
+  color: #d3b89a;
+}

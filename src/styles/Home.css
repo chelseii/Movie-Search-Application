@@ -1,0 +1,33 @@
+.home-image {
+  border: 5px solid #a08363;
+  border-radius: 20px;
+  max-width: 40%;
+  height: auto;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  transition: opacity 1.5s ease-in-out;
+  opacity: 1;
+}
+
+.fade-in {
+  opacity: 1;
+}
+
+.fade-out {
+  opacity: 0;
+}
+
+.home-hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 80vh; 
+  padding: 2rem;
+  margin-top: 5rem;
+  gap: 2rem;
+  font-size: large;
+}
+
+.hero-text{
+  color: #a08363;
+}
+
